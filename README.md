@@ -1,0 +1,25 @@
+![Ilustração lo-fi de Henrique e seu gato no escritório à noite](hero-lofi.webp)
+
+# Henrique Machado Souza
+
+**Desenvolvedor Full Stack com ênfase em Back-end**
+
+Sou técnico em Informática pelo Senac. Gosto de desenvolver ferramentas para atividades que conheço de perto, de organizar uma sessão de RPG a facilitar a entrada de dados que uma equipe recebe em PDF.
+
+## Portal do Mestre
+
+Comecei com um criador de fichas para minha campanha de RPG, Hexatombe: Avatar. Aos poucos, ampliei o projeto para gerenciar campanhas e conduzir sessões com mapas 2D e cenários 3D. Hoje, o mestre hospeda a sessão e os jogadores entram por link.
+
+Trabalhei com o ChatGPT em um processo de desenvolvimento assistido por IA. Eu definia como os recursos deveriam funcionar, revisava o código gerado pelo ChatGPT e analisava a lógica e os aspectos de segurança. Depois, testava cada versão nas visões do mestre e do jogador. Foi assim que identifiquei, por exemplo, que uma troca de itens precisava da aprovação do mestre antes de atualizar os inventários.
+
+## Gestão Rural
+
+Assumi a liderança técnica do projeto, reconstruí o banco de dados e desenvolvi um importador que extrai os dados dos PDFs do cliente e permite conferi-los antes de gravá-los no banco.
+
+## Hexatombe: Avatar
+
+Desenvolvi um criador de fichas para a campanha, com exportação em PDF e importação e exportação em JSON. [Ver repositório](https://github.com/Rickmachado05/hexatombe-avatar)
+
+**Tecnologias** · JavaScript, TypeScript, React, HTML, CSS e SQL
+
+[LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · Portfólio *(em breve)* · Documentação técnica *(em breve)*
