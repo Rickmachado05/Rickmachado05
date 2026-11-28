@@ -16,7 +16,11 @@ Trabalhei com o ChatGPT em um processo de desenvolvimento assistido por IA. Eu d
 
 ## Gestão Rural
 
-Assumi a liderança técnica do projeto, reconstruí o banco de dados e desenvolvi um importador que extrai os dados dos PDFs do cliente e permite conferi-los antes de gravá-los no banco.
+Projeto colaborativo de gestão de estoque, produção, vendas, contatos e informações financeiras, desenvolvido com JavaScript, React, Next.js e MySQL.
+
+Assumi a liderança técnica durante o desenvolvimento, reconstruí o banco de dados e implementei individualmente um importador especializado de PDF. A ferramenta extrai informações dos documentos do cliente, transforma os dados em JSON, permite conferência e confirmação pelo usuário e integra os registros às operações de estoque.
+
+[Ver repositório original](https://github.com/SamuelPorcel/gestao-rural) · [Estudo de caso técnico](docs/gestao-rural.md) · [Contribuidores](https://github.com/SamuelPorcel/gestao-rural/graphs/contributors)
 
 ## Hexatombe: Avatar
 
