@@ -8,7 +8,7 @@ Sou técnico em Informática pelo Senac. Gosto de desenvolver ferramentas para a
 
 ## Portal do Mestre
 
-Comecei com um criador de fichas para minha campanha de RPG, Hexatombe: Avatar. Aos poucos, ampliei o projeto para gerenciar campanhas e conduzir sessões com mapas 2D e cenários 3D. Hoje, o mestre hospeda a sessão e os jogadores entram por link.
+A ideia do Portal do Mestre surgiu quando criei o editor de fichas da minha campanha Hexatombe: Avatar. Depois, desenvolvi o Portal como um projeto independente para gerenciar campanhas e conduzir sessões em 2D e 3D. Hoje, o mestre hospeda a sessão e os jogadores entram por link.
 
 Trabalhei com o ChatGPT em um processo de desenvolvimento assistido por IA. Eu definia como os recursos deveriam funcionar, revisava o código gerado pelo ChatGPT e analisava a lógica e os aspectos de segurança. Depois, testava cada versão nas visões do mestre e do jogador. Foi assim que identifiquei, por exemplo, que uma troca de itens precisava da aprovação do mestre antes de atualizar os inventários.
 
