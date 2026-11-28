@@ -27,3 +27,7 @@ Desenvolvi um criador de fichas para a campanha, com exportação em PDF e impor
 **Tecnologias** · JavaScript, TypeScript, React, HTML, CSS e SQL
 
 [LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · Portfólio *(em breve)* · Documentação técnica *(em breve)*
+
+## Documentação técnica
+
+- [Arquitetura do sistema](docs/arquitetura.md)
