@@ -6,7 +6,7 @@
 
 Sou técnico em Informática pelo Senac, com interesse em arquitetura de software, APIs, bancos de dados e ferramentas que resolvem problemas concretos. Minha trajetória inclui projetos autorais, desenvolvimento colaborativo e liderança técnica.
 
-[LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · Portfólio profissional *(em breve)*
+[LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · [Portfólio profissional](https://portfolio-henrique-pi.vercel.app/)
 
 ## Projetos em destaque
 
@@ -38,6 +38,20 @@ Criador de fichas para uma campanha de RPG, com motor de regras, gerenciamento d
 
 [Abrir projeto](https://hexatombe-avatar.vercel.app/) · [Repositório](https://github.com/Rickmachado05/hexatombe-avatar) · [Arquitetura](https://github.com/Rickmachado05/hexatombe-avatar/blob/main/docs/arquitetura.md) · [Motor de regras](https://github.com/Rickmachado05/hexatombe-avatar/blob/main/docs/motor-de-regras.md)
 
+### Portfólio profissional e biblioteca digital
+
+Site autoral que reúne estudos de caso técnicos, projetos de software e produções criativas. Desenvolvido com Next.js (App Router), React e TypeScript, inclui leitores digitais independentes com navegação por páginas, sumário, zoom, marcadores e retomada local da leitura.
+
+**Tecnologias:** Next.js, React, TypeScript, HTML, CSS e JavaScript.
+
+[Acessar portfólio](https://portfolio-henrique-pi.vercel.app/) · [Repositório e documentação](https://github.com/Rickmachado05/portfolio-henrique)
+
+### Ímpeto RPG 1.0
+
+Sistema universal de RPG de mesa em edição de playtest, com livro de regras ilustrado de 132 páginas, aventura introdutória O Farol Silencioso, materiais para mestres e fichas de personagem. O projeto reúne game design, construção de mecânicas, escrita técnica e produção editorial; o portfólio oferece leitores digitais e downloads gratuitos, incluindo uma ficha universal em PDF preenchível.
+
+[Conhecer o sistema](https://portfolio-henrique-pi.vercel.app/projetos/impeto-rpg) · [Ler o livro](https://portfolio-henrique-pi.vercel.app/livros/impeto/index.html) · [Ler a aventura](https://portfolio-henrique-pi.vercel.app/livros/farol-silencioso/index.html)
+
 ## Competências técnicas
 
 | Área | Tecnologias e práticas |
@@ -68,4 +82,4 @@ Projetos de estudo e experimentação que registram etapas anteriores da minha e
 
 Tenho interesse em oportunidades de desenvolvimento Full Stack, especialmente nas áreas de Back-end, integração de sistemas e bancos de dados.
 
-[LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · [GitHub](https://github.com/Rickmachado05) · Portfólio profissional *(em breve)*
+[LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · [GitHub](https://github.com/Rickmachado05) · [Portfólio profissional](https://portfolio-henrique-pi.vercel.app/)
